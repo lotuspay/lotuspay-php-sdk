@@ -1,0 +1,23 @@
+
+{
+    "name": "lotuspay/php-sdk",
+    "description": "PHP SDK for the Lotuspay REST API",
+    "type": "library",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Lotuspay",
+            "email": "suporte@lotuspay.me"
+        }
+    ],
+    "require": {
+        "php": ">=7.4",
+        "guzzlehttp/guzzle": "^7.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "Lotuspay\\SDK\\": "src/"
+        }
+    },
+    "minimum-stability": "stable"
+}
